@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    color: #333;
+    padding: 20px;
+}
+
+header {
+    background: #1e2a3a;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 1.6rem;
+    margin-bottom: 12px;
+}
+
+#buscador {
+    padding: 10px;
+    width: 100%;
+    max-width: 400px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+#resultado-busqueda {
+    margin-top: 8px;
+    font-size: 0.9rem;
+    color: #a0c4ff;
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.tarjeta {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: border-color 0.2s;
+}
+
+.tarjeta:hover {
+    border-color: #3b82f6;
+}
+
+.tarjeta h2 {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.tarjeta .numero {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #1e2a3a;
+}
+
+#detalle-tarjeta {
+    background: #e8f0fe;
+    padding: 16px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    border-left: 4px solid #3b82f6;
+}
+
+.grafico-contenedor,
+.tabla-contenedor {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.grafico-contenedor h2,
+.tabla-contenedor h2 {
+    font-size: 1.1rem;
+    margin-bottom: 16px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    text-align: left;
+    padding: 10px 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background: #f0f2f5;
+    font-size: 0.9rem;
+}
+
+tbody tr:hover {
+    background: #f9fafb;
+}
+
+/* Responsivo para tablets y móviles */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 1.3rem;
+    }
+
+    .tarjeta .numero {
+        font-size: 1.4rem;
+    }
+
+    th, td {
+        font-size: 0.85rem;
+        padding: 8px 4px;
+    }
+}
+
+@media (max-width: 480px) {
+    .tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    #buscador {
+        font-size: 0.9rem;
+    }
+}
